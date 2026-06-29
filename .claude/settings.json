@@ -1,0 +1,8 @@
+{
+  "plugins": [
+    {
+      "name": "miro-ai",
+      "source": "miroapp/miro-ai"
+    }
+  ]
+}
